@@ -36,15 +36,6 @@ function Projets() {
             linkLabel: 'Demo',
             image: '/lasauce.webp',
         },
-        {
-            name: t('projects.featured.weatherapp.name'),
-            description: t('projects.featured.weatherapp.description'),
-            stack: ['JavaScript', 'Node.js', 'Express', 'MongoDB'],
-            github: 'https://github.com/Wall-E75/weatherapp-frontend',
-            link: 'https://weatherapp-frontend-chi.vercel.app',
-            linkLabel: 'Demo',
-            image: '/weather.avif',
-        },
     ];
 
     return (

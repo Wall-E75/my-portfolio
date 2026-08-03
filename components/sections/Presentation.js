@@ -25,7 +25,6 @@ function Presentation() {
       <ul>
         <li><span>ID :</span> {t('home.profileData.name')}</li>
         <li><span>Job :</span> {t('home.profileData.job')}</li>
-        <li><span>Age :</span> {t('home.profileData.age')}</li>
         <li><span>City :</span> {t('home.profileData.city')}</li>
         <li><span>Mail :</span> <a href={`mailto:${t('home.profileData.email')}`}>{t('home.profileData.email')}</a></li>
       </ul>
