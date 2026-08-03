@@ -288,7 +288,7 @@
                 "company": "Wasabih",
                 "role": "Développeur Full-Stack",
                 "type": "Consultant",
-                "period": "Janv. 2026 — présent",
+                "period": "Déc. 2025 — présent",
                 "location": "Paris",
                 "missions": [
                     {
@@ -306,7 +306,7 @@
                 "company": "Association ESSE",
                 "role": "Développeur Full-Stack",
                 "type": "Freelance",
-                "period": "Oct. — Nov. 2025",
+                "period": "Oct. — Déc. 2025",
                 "location": "Paris",
                 "description": "Conception et développement du site vitrine de l'association ESSE avec Next.js 15, Sanity CMS et Framer Motion. Création de 7 schémas de contenu complexes et formation du client à l'autonomie sur le CMS. SEO optimisé, animations fluides, responsive.",
                 "stack": ["Next.js 15", "Sanity CMS", "Framer Motion"]
@@ -314,8 +314,8 @@
             {
                 "company": "Kone",
                 "role": "Développeur Frontend",
-                "type": "Stage",
-                "period": "Janv. — Avr. 2025",
+                "type": "Freelance",
+                "period": "Mai 2023 — Oct. 2025",
                 "location": "Paris",
                 "description": "Montée en compétences sur Vue.js 3 en contexte professionnel. Développement de composants d'interface, analyse de code existant et application des bonnes pratiques.",
                 "stack": ["Vue.js 3"]
