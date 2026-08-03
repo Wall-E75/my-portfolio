@@ -317,8 +317,8 @@
         "type": "Freelance",
         "period": "May 2023 — Oct. 2025",
         "location": "Paris",
-        "description": "Skill development in Vue.js 3 in a professional context. Interface component development, existing code analysis and application of best practices.",
-        "stack": ["Vue.js 3"]
+        "description": "Development of an advanced search feature enabling users to efficiently filter and sort data. Participation in a complete overhaul of the user interface, bringing innovative solutions and improving overall usability. Complex interface integration: turning highly detailed Figma mockups into fluid, accessible and fully responsive components. API consumption & integration: REST API. Data fetching, caching (React Query/SWR), server-side rendering (SSR) and loading/error state management. Skill development in Vue.js 3 over 2 months, UI component development, existing code analysis.",
+        "stack": ["JavaScript", "React/Next.js", "HTML/CSS", "API REST", "Vue.js 3"]
       },
       {
         "company": "Association ESSE",

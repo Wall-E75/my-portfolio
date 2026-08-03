@@ -317,8 +317,8 @@
                 "type": "Freelance",
                 "period": "Mai 2023 — Oct. 2025",
                 "location": "Paris",
-                "description": "Montée en compétences sur Vue.js 3 en contexte professionnel. Développement de composants d'interface, analyse de code existant et application des bonnes pratiques.",
-                "stack": ["Vue.js 3"]
+                "description": "Développement d'une fonctionnalité de recherche avancée permettant aux utilisateurs de filtrer et de trier les données de manière efficace. Participation à la refonte complète de l'interface utilisateur, en apportant des solutions innovantes et en améliorant l'ergonomie générale. Intégration d'interfaces complexes : transformer des maquettes Figma ultra-détaillées en composants fluides, accessibles et parfaitement responsive. Consommation & Intégration d'API : API REST. Récupération de données, mise en cache (React Query/SWR), rendu côté serveur (SSR) et la gestion des états de chargement/erreur. Montée en compétences sur Vue.js 3 en 2 mois, développement de composants d'interface utilisateurs, analyse de code existant.",
+                "stack": ["JavaScript", "React/Next.js", "HTML/CSS", "API REST", "Vue.js 3"]
             },
             {
                 "company": "Association ESSE",
