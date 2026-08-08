@@ -1,12 +1,9 @@
 import styles from '@styles/Presentation.module.css';
-import NextImageModule from 'next/image';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faDownload } from '@fortawesome/free-solid-svg-icons';
 import { merriweather } from '../ui/fonts';
 import { useTranslation } from 'next-i18next';
 import Buttons from '../ui/Buttons';
-
-const Image = NextImageModule.default || NextImageModule;
 
 function Presentation() {
   const { t } = useTranslation('common');
@@ -34,16 +31,6 @@ function Presentation() {
   return (
     <>
       <div className={styles.presentationIntro}>
-        <div className={styles.imageContainer}>
-          <Image
-            src="/photo_de_profil.webp"
-            alt="Photo de Wali Sylla"
-            width={300}
-            height={450}
-            priority={true}
-            style={{ borderRadius: '5%' }}
-          />
-        </div>
         <div className={styles.greeting}>
           <h1 className={`${styles.greetingTitle} ${merriweather.className}`}>{t('home.greeting')}</h1>
           <q className={styles.greetingText}>{t('home.description')}</q>
