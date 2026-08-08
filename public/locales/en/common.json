@@ -287,7 +287,7 @@
         "company": "Wasabih",
         "role": "Full-Stack Developer",
         "type": "Consultant",
-        "period": "Dec. 2025 — present",
+        "period": "Dec. 2025 — May 2026",
         "location": "Paris",
         "missions": [
           {
@@ -311,19 +311,19 @@
         "stack": ["Next.js 15", "Sanity CMS", "Framer Motion"]
       },
       {
-        "company": "Kone",
+        "company": "Independent mission",
         "role": "Frontend Developer",
         "type": "Freelance",
-        "period": "May 2023 — Oct. 2025",
+        "period": "May 2023 — Nov. 2025",
         "location": "Paris",
-        "description": "Development of an advanced search feature enabling users to efficiently filter and sort data. Participation in a complete overhaul of the user interface, bringing innovative solutions and improving overall usability. Complex interface integration: turning highly detailed Figma mockups into fluid, accessible and fully responsive components. API consumption & integration: REST API. Data fetching, caching (React Query/SWR), server-side rendering (SSR) and loading/error state management. Skill development in Vue.js 3 over 2 months, UI component development, existing code analysis.",
+        "description": "Reproduction and integration of complex React components from Figma mockups, in compliance with responsive design and accessibility requirements. Partial redesign of existing interfaces: legacy code analysis, identification of UX improvement points, integration of new fluid and accessible components. REST API consumption with loading, error and caching state management. Server-side rendering (SSR) with Next.js and global state management. Analysis of existing professional code and application of best practices (clean code, component structure, naming conventions). Skill development in Vue.js 3, UI component development. Regular use of Git, code reviews and technical documentation.",
         "stack": ["JavaScript", "React/Next.js", "HTML/CSS", "API REST", "Vue.js 3"]
       },
       {
         "company": "Association ESSE",
         "role": "Educational Coordinator",
         "type": "Full-time",
-        "period": "Oct. 2014 — Oct. 2025",
+        "period": "Apr. 2014 — Oct. 2025",
         "location": "Paris",
         "description": "12 years managing multi-partner projects, team management and coordinator supervision. Communication with diverse audiences, budget management. Skills directly transferable to development: autonomy, rigor, documentation, teamwork."
       }
