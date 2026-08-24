@@ -195,6 +195,10 @@
         "name": "La Sauce",
         "description": "Fullstack platform connecting associations with individuals. Team project (3 devs, 10 days). React, Redux, Node.js, Express, MongoDB."
       },
+      "petitspas": {
+        "name": "PetitsPas",
+        "description": "Web app recommending activities for parents, designed and built solo end-to-end. Authentication, RLS security, state management, unit tests, PWA. Next.js 15, TypeScript, Supabase, Anthropic API integration."
+      },
       "weatherapp": {
         "name": "WeatherApp",
         "description": "Fullstack weather app. City-based weather lookup via third-party API. Vanilla JavaScript, Node.js, Express, MongoDB."
@@ -302,22 +306,26 @@
         "stack": ["Node.js", "Express", "Supabase", "PostgreSQL", "MySQL", "Git", "WSL2", "PM2", "NGINX"]
       },
       {
-        "company": "Association ESSE",
-        "role": "Full-Stack Developer",
+        "company": "Independent missions",
+        "role": "Full-Stack Freelance Developer",
         "type": "Freelance",
-        "period": "Oct. — Dec. 2025",
+        "period": "May 2023 — Dec. 2025",
         "location": "Paris",
-        "description": "Design and development of the ESSE association showcase website using Next.js 15, Sanity CMS and Framer Motion. Creation of 7 complex content schemas and client training for CMS autonomy. Optimized SEO, smooth animations, responsive.",
-        "stack": ["Next.js 15", "Sanity CMS", "Framer Motion"]
-      },
-      {
-        "company": "Independent mission",
-        "role": "Frontend Developer",
-        "type": "Freelance",
-        "period": "May 2023 — Nov. 2025",
-        "location": "Paris",
-        "description": "Reproduction and integration of complex React components from Figma mockups, in compliance with responsive design and accessibility requirements. Partial redesign of existing interfaces: legacy code analysis, identification of UX improvement points, integration of new fluid and accessible components. REST API consumption with loading, error and caching state management. Server-side rendering (SSR) with Next.js and global state management. Analysis of existing professional code and application of best practices (clean code, component structure, naming conventions). Skill development in Vue.js 3, UI component development. Regular use of Git, code reviews and technical documentation.",
-        "stack": ["JavaScript", "React/Next.js", "HTML/CSS", "API REST", "Vue.js 3"]
+        "missions": [
+          {
+            "title": "ESSE Association Showcase Website",
+            "description": "Development of a complete showcase website for the ESSE association (Next.js 15, Framer Motion), SEO optimized, with 7 custom Sanity CMS schemas making the client fully autonomous."
+          },
+          {
+            "title": "React Component Integration",
+            "description": "Integration of complex React components from Figma mockups for several clients, with attention to responsive design and accessibility."
+          },
+          {
+            "title": "Interface Overhauls & Skill Development",
+            "description": "Overhaul of existing interfaces and REST API consumption with Next.js SSR; skill development in Vue.js 3 in production."
+          }
+        ],
+        "stack": ["Next.js 15", "React", "JavaScript", "Sanity CMS", "Framer Motion", "API REST", "Vue.js 3", "HTML/CSS"]
       },
       {
         "company": "Association ESSE",

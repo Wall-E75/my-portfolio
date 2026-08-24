@@ -195,6 +195,10 @@
                 "name": "La Sauce",
                 "description": "Plateforme fullstack de mise en relation associations/particuliers. Projet d'équipe (3 devs, 10 jours). React, Redux, Node.js, Express, MongoDB."
             },
+            "petitspas": {
+                "name": "PetitsPas",
+                "description": "Application web de recommandation d'activités pour parents, conçue et développée en solo. Authentification, sécurité RLS, gestion d'état, tests unitaires, PWA. Next.js 15, TypeScript, Supabase, intégration API Anthropic."
+            },
             "weatherapp": {
                 "name": "WeatherApp",
                 "description": "Application météo fullstack. Consultation par ville via API tierce. JavaScript vanilla, Node.js, Express, MongoDB."
@@ -302,22 +306,26 @@
                 "stack": ["Node.js", "Express", "Supabase", "PostgreSQL", "MySQL", "Git", "WSL2", "PM2", "NGINX"]
             },
             {
-                "company": "Association ESSE",
-                "role": "Développeur Full-Stack",
+                "company": "Missions indépendantes",
+                "role": "Développeur Full-Stack Freelance",
                 "type": "Freelance",
-                "period": "Oct. — Déc. 2025",
+                "period": "Mai 2023 — Déc. 2025",
                 "location": "Paris",
-                "description": "Conception et développement du site vitrine de l'association ESSE avec Next.js 15, Sanity CMS et Framer Motion. Création de 7 schémas de contenu complexes et formation du client à l'autonomie sur le CMS. SEO optimisé, animations fluides, responsive.",
-                "stack": ["Next.js 15", "Sanity CMS", "Framer Motion"]
-            },
-            {
-                "company": "Mission indépendante",
-                "role": "Développeur Frontend",
-                "type": "Freelance",
-                "period": "Mai 2023 — Nov. 2025",
-                "location": "Paris",
-                "description": "Reproduction et intégration de composants React complexes à partir de maquettes Figma, en respectant les contraintes de responsive design et d'accessibilité. Refonte partielle d'interfaces existantes : analyse du code legacy, identification des points d'amélioration UX, intégration de nouveaux composants fluides et accessibles. Consommation d'API REST avec gestion des états de chargement, d'erreur et mise en cache. Rendu côté serveur (SSR) avec Next.js et gestion des états globaux. Analyse de code professionnel existant et application des bonnes pratiques (clean code, structure de composants, naming conventions). Montée en compétences sur Vue.js 3, développement de composants d'interface. Pratique régulière de Git, revues de code et documentation technique.",
-                "stack": ["JavaScript", "React/Next.js", "HTML/CSS", "API REST", "Vue.js 3"]
+                "missions": [
+                    {
+                        "title": "Site vitrine Association ESSE",
+                        "description": "Développement d'un site vitrine complet pour l'association ESSE (Next.js 15, Framer Motion), SEO optimisé, avec 7 schémas Sanity CMS sur mesure rendant le client 100% autonome."
+                    },
+                    {
+                        "title": "Intégration de composants React",
+                        "description": "Intégration de composants React complexes à partir de maquettes Figma pour plusieurs clients, avec attention portée au responsive design et à l'accessibilité."
+                    },
+                    {
+                        "title": "Refonte d'interfaces & montée en compétences",
+                        "description": "Refonte d'interfaces existantes et consommation d'API REST avec SSR Next.js ; montée en compétences sur Vue.js 3 en production."
+                    }
+                ],
+                "stack": ["Next.js 15", "React", "JavaScript", "Sanity CMS", "Framer Motion", "API REST", "Vue.js 3", "HTML/CSS"]
             },
             {
                 "company": "Association ESSE",
