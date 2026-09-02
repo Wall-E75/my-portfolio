@@ -36,6 +36,15 @@ function Projets() {
             linkLabel: 'Demo',
             image: '/lasauce.webp',
         },
+        {
+            name: t('projects.featured.petitspas.name'),
+            description: t('projects.featured.petitspas.description'),
+            stack: ['Next.js 15', 'TypeScript', 'Supabase', 'Zustand', 'Jest'],
+            github: 'https://github.com/Wall-E75/petitpas',
+            link: 'https://petitpas-rho.vercel.app/',
+            linkLabel: 'Demo',
+            image: '/petitspas.webp',
+        },
     ];
 
     return (
