@@ -5,7 +5,7 @@
     "projects": "Projects",
     "projectsTitle": "Discover my projects",
     "skills": "Skills",
-    "skillsTitle": "My technical skills", 
+    "skillsTitle": "My technical skills",
     "experience": "Experience",
     "experienceTitle": "My professional experience",
     "education": "Education",
@@ -85,39 +85,39 @@
     }
   },
   "education": {
-      "title": "Education & Certifications",
-      "diploma": {
-        "title": "Diploma",
-        "year": "2025",
-        "level": "RNCP Level 6 Certification (Bachelor's +3/4)",
-        "name": "Web and Mobile Application Designer Developer "
-      },
-      "training": {
-        "title": "Training",
-        "items": [
-          {
-              "period": "2024 - 2025",
-              "name": "CodingBootCamp - La Capsule"
-          },
-          {
-              "period": "2022 - 2023",
-              "name": "Web Developer - OpenClassRooms"
-          }
-        ]
-      },
-      "languages": {
-        "title": "Languages",
-        "items": [
-            {
-                "language": "French",
-                "level": "native language"
-            },
-            {
-                "language": "English",
-                "level": "technical documentation comprehension, intermediate oral expression"
-            }
-        ]
-      }
+    "title": "Education & Certifications",
+    "diploma": {
+      "title": "Diploma",
+      "year": "2025",
+      "level": "RNCP Level 6 Certification (Bachelor's +3/4)",
+      "name": "Web and Mobile Application Designer Developer "
+    },
+    "training": {
+      "title": "Training",
+      "items": [
+        {
+          "period": "2024 - 2025",
+          "name": "CodingBootCamp - La Capsule"
+        },
+        {
+          "period": "2022 - 2023",
+          "name": "Web Developer - OpenClassRooms"
+        }
+      ]
+    },
+    "languages": {
+      "title": "Languages",
+      "items": [
+        {
+          "language": "French",
+          "level": "native language"
+        },
+        {
+          "language": "English",
+          "level": "technical documentation comprehension, intermediate oral expression"
+        }
+      ]
+    }
   },
   "skills": {
     "title": "My Skills",
@@ -290,52 +290,98 @@
       {
         "company": "Wasabih",
         "role": "Full-Stack Developer",
-        "type": "Consultant",
-        "period": "Dec. 2025 — May 2026",
-        "location": "Paris",
-        "missions": [
-          {
-            "title": "Open Graph Prerender Server",
-            "description": "Autonomous development of a Node.js/Express server dynamically generating sharing metadata (Facebook, LinkedIn, WhatsApp) for 5 content types. Modular architecture, detection of 15+ bot types, XSS security, SQL optimization and complete README documentation. Ready for NGINX + Alibaba Cloud deployment."
-          },
-          {
-            "title": "Data Extraction & Migration",
-            "description": "Complete extraction of a 48-column table from a 9.3 MB SQL dump under WSL2/MySQL. Usable CSV delivered in 3 hours in an emergency situation."
-          }
-        ],
-        "stack": ["Node.js", "Express", "Supabase", "PostgreSQL", "MySQL", "Git", "WSL2", "PM2", "NGINX"]
-      },
-      {
-        "company": "Independent missions",
-        "role": "Full-Stack Freelance Developer",
         "type": "Freelance",
-        "period": "May 2023 — Dec. 2025",
+        "period": "Dec. 2025 — May 2026",
+        "location": "Remote",
+        "missions": [
+          {
+            "title": "Open Graph prerender server in production",
+            "description": "Autonomous development of a Node.js/Express server dynamically generating sharing metadata (Facebook, LinkedIn, WhatsApp) for 5 content types. Modular architecture, detection of 15+ bot types. Production deployment: NGINX, PM2 and DNS configuration (Alibaba Cloud), CI/CD with GitHub Actions."
+          },
+          {
+            "title": "Security & quality",
+            "description": "Security hardening (XSS escaping), tests on Supabase data, SQL optimization and README documentation."
+          },
+          {
+            "title": "Data migration",
+            "description": "Migration of a 48-column table (9.3 MB) completed in 3 hours."
+          },
+          {
+            "title": "React audit",
+            "description": "Audit of a React application: 5 issues identified, 4 fixed."
+          }
+        ],
+        "stack": [
+          "Node.js",
+          "Express",
+          "React",
+          "Supabase",
+          "PostgreSQL",
+          "MySQL",
+          "NGINX",
+          "PM2",
+          "GitHub Actions"
+        ]
+      },
+      {
+        "company": "ESSE Association",
+        "role": "Web Developer",
+        "type": "Freelance",
+        "period": "Oct. — Dec. 2025",
         "location": "Paris",
         "missions": [
           {
-            "title": "ESSE Association Showcase Website",
-            "description": "Development of a complete showcase website for the ESSE association (Next.js 15, Framer Motion), SEO optimized, with 7 custom Sanity CMS schemas making the client fully autonomous."
+            "title": "Next.js 15 / Sanity CMS showcase website",
+            "description": "Development of the association's showcase website with 7 custom Sanity content schemas."
           },
           {
-            "title": "React Component Integration",
-            "description": "Integration of complex React components from Figma mockups for several clients, with attention to responsive design and accessibility."
-          },
-          {
-            "title": "Interface Overhauls & Skill Development",
-            "description": "Overhaul of existing interfaces and REST API consumption with Next.js SSR; skill development in Vue.js 3 in production."
+            "title": "Client training",
+            "description": "Trained the client to manage the back-office autonomously."
           }
         ],
-        "stack": ["Next.js 15", "React", "JavaScript", "Sanity CMS", "Framer Motion", "API REST", "Vue.js 3", "HTML/CSS"]
+        "stack": [
+          "Next.js 15",
+          "React",
+          "Sanity CMS",
+          "Framer Motion"
+        ]
       },
       {
-        "company": "Association ESSE",
+        "company": "Ad-hoc missions",
+        "role": "Web Developer",
+        "type": "Independent missions",
+        "period": "May 2023 — Nov. 2025",
+        "location": "Paris",
+        "missions": [
+          {
+            "title": "React integration",
+            "description": "Integration of React components from mockups and overhaul of existing interfaces, with tasks reviewed by a senior developer."
+          },
+          {
+            "title": "SEO",
+            "description": "Search engine optimization."
+          },
+          {
+            "title": "Vue.js 3",
+            "description": "Getting started with Vue.js 3."
+          }
+        ],
+        "stack": [
+          "React",
+          "Next.js",
+          "JavaScript",
+          "Vue.js 3",
+          "HTML/CSS"
+        ]
+      },
+      {
+        "company": "City of Paris, ESSE Association, French Red Cross, La Sauvegarde, Ligue de l'Enseignement",
         "role": "Educational Coordinator",
-        "type": "Full-time",
+        "type": "Youth work & supervision",
         "period": "Apr. 2014 — Oct. 2025",
         "location": "Paris",
-        "description": "12 years managing multi-partner projects, team management and coordinator supervision. Communication with diverse audiences, budget management. Skills directly transferable to development: autonomy, rigor, documentation, teamwork."
+        "description": "12 years of project management; BAFA referent and tutor (17 young people mentored over 6 years). Teaching and communication with families and partners: strong assets for user support and teamwork."
       }
     ]
   }
 }
-

@@ -4,7 +4,7 @@
         "mainNavigation": "Navigation principale",
         "projects": "Projets",
         "projectsTitle": "Découvrez mes projets",
-        "skills": "Compétences", 
+        "skills": "Compétences",
         "skillsTitle": "Mes compétences techniques",
         "experience": "Expériences",
         "experienceTitle": "Mon expérience professionnelle",
@@ -290,50 +290,97 @@
             {
                 "company": "Wasabih",
                 "role": "Développeur Full-Stack",
-                "type": "Consultant",
-                "period": "Déc. 2025 — Mai 2026",
-                "location": "Paris",
-                "missions": [
-                    {
-                        "title": "Serveur prerender Open Graph",
-                        "description": "Développement autonome d'un serveur Node.js/Express générant dynamiquement les métadonnées de partage (Facebook, LinkedIn, WhatsApp) pour 5 types de contenus. Architecture modulaire, détection de 15+ types de bots, sécurisation XSS, optimisation SQL et documentation README complète. Prêt pour déploiement NGINX + Alibaba Cloud."
-                    },
-                    {
-                        "title": "Extraction & migration de données",
-                        "description": "Extraction complète d'une table de 48 colonnes depuis un dump SQL de 9,3 Mo sous WSL2/MySQL. CSV exploitable livré en 3h en situation d'urgence."
-                    }
-                ],
-                "stack": ["Node.js", "Express", "Supabase", "PostgreSQL", "MySQL", "Git", "WSL2", "PM2", "NGINX"]
-            },
-            {
-                "company": "Missions indépendantes",
-                "role": "Développeur Full-Stack Freelance",
                 "type": "Freelance",
-                "period": "Mai 2023 — Déc. 2025",
-                "location": "Paris",
+                "period": "Déc. 2025 — Mai 2026",
+                "location": "Remote",
                 "missions": [
                     {
-                        "title": "Site vitrine Association ESSE",
-                        "description": "Développement d'un site vitrine complet pour l'association ESSE (Next.js 15, Framer Motion), SEO optimisé, avec 7 schémas Sanity CMS sur mesure rendant le client 100% autonome."
+                        "title": "Serveur prerender Open Graph en production",
+                        "description": "Développement autonome d'un serveur Node.js/Express générant dynamiquement les métadonnées de partage (Facebook, LinkedIn, WhatsApp) pour 5 types de contenus. Architecture modulaire, détection de 15+ types de bots. Mise en production : configuration NGINX, PM2 et DNS (Alibaba Cloud), CI/CD avec GitHub Actions."
                     },
                     {
-                        "title": "Intégration de composants React",
-                        "description": "Intégration de composants React complexes à partir de maquettes Figma pour plusieurs clients, avec attention portée au responsive design et à l'accessibilité."
+                        "title": "Sécurité & qualité",
+                        "description": "Sécurisation (échappement XSS), tests sur données Supabase, optimisation SQL et rédaction du README."
                     },
                     {
-                        "title": "Refonte d'interfaces & montée en compétences",
-                        "description": "Refonte d'interfaces existantes et consommation d'API REST avec SSR Next.js ; montée en compétences sur Vue.js 3 en production."
+                        "title": "Migration de données",
+                        "description": "Migration d'une table de 48 colonnes (9,3 Mo) réalisée en 3 h."
+                    },
+                    {
+                        "title": "Audit React",
+                        "description": "Audit d'une application React : 5 points d'amélioration identifiés, 4 corrigés."
                     }
                 ],
-                "stack": ["Next.js 15", "React", "JavaScript", "Sanity CMS", "Framer Motion", "API REST", "Vue.js 3", "HTML/CSS"]
+                "stack": [
+                    "Node.js",
+                    "Express",
+                    "React",
+                    "Supabase",
+                    "PostgreSQL",
+                    "MySQL",
+                    "NGINX",
+                    "PM2",
+                    "GitHub Actions"
+                ]
             },
             {
                 "company": "Association ESSE",
+                "role": "Développeur Web",
+                "type": "Freelance",
+                "period": "Oct. — Déc. 2025",
+                "location": "Paris",
+                "missions": [
+                    {
+                        "title": "Site vitrine Next.js 15 / Sanity CMS",
+                        "description": "Développement du site vitrine de l'association avec 7 schémas de contenu Sanity sur mesure."
+                    },
+                    {
+                        "title": "Formation du client",
+                        "description": "Accompagnement et formation du client à l'autonomie sur le back-office."
+                    }
+                ],
+                "stack": [
+                    "Next.js 15",
+                    "React",
+                    "Sanity CMS",
+                    "Framer Motion"
+                ]
+            },
+            {
+                "company": "Missions ponctuelles",
+                "role": "Développeur Web",
+                "type": "Missions indépendantes",
+                "period": "Mai 2023 — Nov. 2025",
+                "location": "Paris",
+                "missions": [
+                    {
+                        "title": "Intégration React",
+                        "description": "Intégration de composants React à partir de maquettes et refonte d'interfaces existantes, tâches relues par un développeur senior."
+                    },
+                    {
+                        "title": "SEO",
+                        "description": "Optimisation du référencement naturel."
+                    },
+                    {
+                        "title": "Vue.js 3",
+                        "description": "Prise en main de Vue.js 3."
+                    }
+                ],
+                "stack": [
+                    "React",
+                    "Next.js",
+                    "JavaScript",
+                    "Vue.js 3",
+                    "HTML/CSS"
+                ]
+            },
+            {
+                "company": "Ville de Paris, Association ESSE, Croix-Rouge, La Sauvegarde, Ligue de l'Enseignement",
                 "role": "Responsable Pédagogique",
-                "type": "CDI",
+                "type": "Animation et encadrement",
                 "period": "Avr. 2014 — Oct. 2025",
                 "location": "Paris",
-                "description": "12 ans de gestion de projets multi-partenaires, management d'équipes et coordination d'intervenants. Communication avec des publics variés, pilotage de budget. Compétences directement transférables au développement : autonomie, rigueur, documentation, travail en équipe."
+                "description": "12 ans de gestion de projet ; référent BAFA et tuteur (17 jeunes accompagnés sur 6 ans). Pédagogie et communication avec les familles et partenaires : des atouts pour le support utilisateur et le travail en équipe."
             }
         ]
     }
