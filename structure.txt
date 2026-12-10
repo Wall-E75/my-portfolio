@@ -74,7 +74,7 @@ public/:
   competences.webp
   contact.webp
   css_logo_icon.webp
-  CV_Wali_Sylla_Developpeur_Web_JS.pdf
+  CV_Wali_Sylla.pdf
   experiences.webp
   favicon.ico
   formation.webp

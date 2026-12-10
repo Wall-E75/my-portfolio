@@ -96,12 +96,24 @@
       "title": "Training",
       "items": [
         {
+          "period": "In progress",
+          "name": "GLPI training (ticketing and asset management) - OpenClassrooms"
+        },
+        {
           "period": "2024 - 2025",
           "name": "CodingBootCamp - La Capsule"
         },
         {
           "period": "2022 - 2023",
           "name": "Web Developer - OpenClassRooms"
+        },
+        {
+          "period": "2016",
+          "name": "BPJEPS (youth & community work diploma)"
+        },
+        {
+          "period": "2013",
+          "name": "BAFA (youth leader certificate)"
         }
       ]
     },
@@ -114,7 +126,7 @@
         },
         {
           "language": "English",
-          "level": "technical documentation comprehension, intermediate oral expression"
+          "level": "B1/B2 (reading technical documentation)"
         }
       ]
     }
@@ -296,7 +308,7 @@
         "missions": [
           {
             "title": "Open Graph prerender server in production",
-            "description": "Autonomous development of a Node.js/Express server dynamically generating sharing metadata (Facebook, LinkedIn, WhatsApp) for 5 content types. Modular architecture, detection of 15+ bot types. Production deployment: NGINX, PM2 and DNS configuration (Alibaba Cloud), CI/CD with GitHub Actions."
+            "description": "Autonomous development of a Node.js/Express server dynamically generating sharing metadata (Facebook, LinkedIn, WhatsApp) for 5 content types. Modular architecture, detection of 15+ bot types. Production deployment: NGINX, PM2 and DNS configuration, CI/CD with GitHub Actions."
           },
           {
             "title": "Security & quality",
@@ -375,12 +387,20 @@
         ]
       },
       {
+        "company": "French Red Cross",
+        "role": "Night Watchman (part-time)",
+        "type": "Permanent contract",
+        "period": "2020 — Present",
+        "location": "Bobigny",
+        "description": "Independent incident handling, written reports and strict confidentiality."
+      },
+      {
         "company": "City of Paris, ESSE Association, French Red Cross, La Sauvegarde, Ligue de l'Enseignement",
-        "role": "Educational Coordinator",
-        "type": "Youth work & supervision",
-        "period": "Apr. 2014 — Oct. 2025",
+        "role": "Youth Worker, then Educator and Educational Coordinator",
+        "type": "Youth work & education",
+        "period": "Aug. 2009 — Oct. 2025",
         "location": "Paris",
-        "description": "12 years of project management; BAFA referent and tutor (17 young people mentored over 6 years). Teaching and communication with families and partners: strong assets for user support and teamwork."
+        "description": "16 years in youth work and social & sports education: youth worker from 2009, then educator from 2014. 12 years of project management; BAFA referent and tutor (17 young people mentored over 6 years). Teaching and communication with families and partners: strong assets for user support and teamwork."
       }
     ]
   }

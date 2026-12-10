@@ -10,8 +10,8 @@ function Presentation() {
 
   const handleClick = () => {
     const link = document.createElement('a');
-    link.href = '/CV_Wali_Sylla_Developpeur_Fullstack.pdf';
-    link.download = 'CV_Wali_Sylla_Developpeur_Fullstack.pdf';
+    link.href = '/CV_Wali_Sylla.pdf';
+    link.download = 'CV_Wali_Sylla.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

@@ -96,12 +96,24 @@
             "title": "Formations",
             "items": [
                 {
+                    "period": "En cours",
+                    "name": "Formation GLPI (gestion de tickets et de parc) - OpenClassrooms"
+                },
+                {
                     "period": "2024 - 2025",
                     "name": "CodingBootCamp - La Capsule"
                 },
                 {
                     "period": "2022 - 2023",
                     "name": "Développeur web - OpenClassRooms"
+                },
+                {
+                    "period": "2016",
+                    "name": "BPJEPS Loisirs Tous Publics"
+                },
+                {
+                    "period": "2013",
+                    "name": "BAFA"
                 }
             ]
         },
@@ -114,7 +126,7 @@
                 },
                 {
                     "language": "Anglais",
-                    "level": "Compréhension de documentation technique, expression orale intermédiaire"
+                    "level": "B1/B2 (lecture de documentation technique)"
                 }
             ]
         }
@@ -296,7 +308,7 @@
                 "missions": [
                     {
                         "title": "Serveur prerender Open Graph en production",
-                        "description": "Développement autonome d'un serveur Node.js/Express générant dynamiquement les métadonnées de partage (Facebook, LinkedIn, WhatsApp) pour 5 types de contenus. Architecture modulaire, détection de 15+ types de bots. Mise en production : configuration NGINX, PM2 et DNS (Alibaba Cloud), CI/CD avec GitHub Actions."
+                        "description": "Développement autonome d'un serveur Node.js/Express générant dynamiquement les métadonnées de partage (Facebook, LinkedIn, WhatsApp) pour 5 types de contenus. Architecture modulaire, détection de 15+ types de bots. Mise en production : configuration NGINX, PM2 et DNS, CI/CD avec GitHub Actions."
                     },
                     {
                         "title": "Sécurité & qualité",
@@ -375,12 +387,20 @@
                 ]
             },
             {
+                "company": "Croix-Rouge française",
+                "role": "Veilleur de nuit (temps partiel)",
+                "type": "CDI",
+                "period": "2020 — Aujourd'hui",
+                "location": "Bobigny",
+                "description": "Gestion d'incidents en autonomie, rédaction de comptes rendus et respect de la confidentialité."
+            },
+            {
                 "company": "Ville de Paris, Association ESSE, Croix-Rouge, La Sauvegarde, Ligue de l'Enseignement",
-                "role": "Responsable Pédagogique",
-                "type": "Animation et encadrement",
-                "period": "Avr. 2014 — Oct. 2025",
+                "role": "Animateur, puis Éducateur et Responsable Pédagogique",
+                "type": "Animation et éducation",
+                "period": "Août 2009 — Oct. 2025",
                 "location": "Paris",
-                "description": "12 ans de gestion de projet ; référent BAFA et tuteur (17 jeunes accompagnés sur 6 ans). Pédagogie et communication avec les familles et partenaires : des atouts pour le support utilisateur et le travail en équipe."
+                "description": "16 ans dans l'animation et l'éducation sociale et sportive : animateur dès 2009, puis éducateur à partir de 2014. 12 ans de gestion de projet ; référent BAFA et tuteur (17 jeunes accompagnés sur 6 ans). Pédagogie et communication avec les familles et partenaires : des atouts pour le support utilisateur et le travail en équipe."
             }
         ]
     }
